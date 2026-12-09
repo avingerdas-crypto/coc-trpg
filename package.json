@@ -1,0 +1,9 @@
+{
+  "name": "coc-trpg",
+  "version": "6.1.0",
+  "description": "暗夜调查局 - 免注册的 COC 7th 在线跑团桌",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" }
+}

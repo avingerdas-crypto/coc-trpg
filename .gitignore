@@ -1,0 +1,6 @@
+data/
+bin/
+raw2/
+shots/
+node_modules/
+*.log
